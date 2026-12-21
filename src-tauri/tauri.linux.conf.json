@@ -1,0 +1,20 @@
+{
+  "app": {
+    "windows": [
+      {
+        "title": "DBX",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 760,
+        "minHeight": 700,
+        "resizable": false,
+        "fullscreen": false,
+        "visible": false,
+        "transparent": true,
+        "hiddenTitle": false,
+        "acceptFirstMouse": false,
+        "create": false
+      }
+    ]
+  }
+}

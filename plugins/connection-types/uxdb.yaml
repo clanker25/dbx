@@ -1,0 +1,38 @@
+schemaVersion: 1
+order: 300
+dbType: uxdb
+compareModes: [schema, data]
+rustVariant: Uxdb
+label: 优炫 UXDB
+dialect: PostgreSQL
+runtimeMode: agent
+mcpMode: bridge
+agentKey: uxdb
+driverStoreVisible: true
+driverStoreOrder: 3
+singleConnectionPool: false
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 52025
+traits:
+  schemaAware: true
+  treeSchema: true
+  pgVacuum: true
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: true
+  objectSource: true
+  schemaSearch: true
+  diagram: true
+  tableDataEdit: false
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: true
+  sqlExplain: false
+  userAdmin: false
+  driverManagement: false

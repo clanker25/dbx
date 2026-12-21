@@ -1,0 +1,37 @@
+schemaVersion: 0
+order: 490
+dbType: snowflake
+compareModes: [schema, data]
+rustVariant: Snowflake
+label: Snowflake
+runtimeMode: agent
+mcpMode: bridge
+agentKey: snowflake
+driverStoreVisible: true
+driverStoreOrder: 30
+singleConnectionPool: true
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 443
+traits:
+  schemaAware: false
+  databaseSchemaQualified: true
+  treeSchema: true
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: true
+  objectSource: false
+  schemaSearch: true
+  diagram: false
+  tableDataEdit: false
+  tableStructureEdit: false
+  tableImport: false
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: false
+  sqlExplain: true
+  userAdmin: false
+  driverManagement: true

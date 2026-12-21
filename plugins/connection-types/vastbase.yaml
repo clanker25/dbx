@@ -1,0 +1,39 @@
+schemaVersion: 0
+order: 300
+dbType: vastbase
+compareModes: [schema, data]
+transferSupportLevel: best-effort
+rustVariant: Vastbase
+label: 海量 Vastbase
+dialect: Vastbase
+runtimeMode: agent
+mcpMode: bridge
+agentKey: vastbase
+driverStoreVisible: true
+driverStoreOrder: 6
+singleConnectionPool: true
+metadataConnectionScoped: false
+skipTcpProbe: false
+defaultPort: 5432
+traits:
+  schemaAware: true
+  treeSchema: true
+  pgVacuum: true
+supportLevel: operate
+capabilities:
+  queryExecution: false
+  metadataBrowse: false
+  objectBrowser: true
+  objectSource: true
+  schemaSearch: true
+  diagram: true
+  tableDataEdit: true
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: true
+  sqlFileExecution: true
+  databaseCreate: true
+  fieldLineage: true
+  sqlExplain: false
+  userAdmin: false
+  driverManagement: true

@@ -1,0 +1,36 @@
+schemaVersion: 1
+order: 360
+dbType: saphana
+compareModes: [schema, data]
+rustVariant: SapHana
+label: SAP HANA
+runtimeMode: agent
+mcpMode: bridge
+agentKey: saphana
+driverStoreVisible: true
+driverStoreOrder: 9
+singleConnectionPool: false
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 30015
+traits:
+  schemaAware: true
+  treeSchema: true
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: false
+  objectSource: true
+  schemaSearch: true
+  diagram: true
+  tableDataEdit: true
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: true
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: true
+  sqlExplain: false
+  userAdmin: false
+  driverManagement: false

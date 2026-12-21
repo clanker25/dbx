@@ -1,0 +1,34 @@
+schemaVersion: 1
+order: 50
+dbType: turso
+compareModes: [schema, data]
+transferSupportLevel: best-effort
+rustVariant: Turso
+label: Turso
+dialect: Turso
+runtimeMode: native
+mcpMode: direct
+singleConnectionPool: true
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 443
+traits:
+  diagramSql: true
+supportLevel: operate
+capabilities:
+  queryExecution: false
+  metadataBrowse: true
+  objectBrowser: false
+  objectSource: true
+  schemaSearch: false
+  diagram: true
+  tableDataEdit: false
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: true
+  sqlExplain: false
+  userAdmin: false
+  driverManagement: false

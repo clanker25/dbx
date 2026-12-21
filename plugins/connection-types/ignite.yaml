@@ -1,0 +1,36 @@
+schemaVersion: 1
+order: 610
+dbType: ignite
+compareModes: [schema, data]
+rustVariant: Ignite
+label: Apache Ignite
+runtimeMode: agent
+mcpMode: bridge
+agentKey: ignite
+driverStoreVisible: true
+driverStoreOrder: 31
+singleConnectionPool: true
+metadataConnectionScoped: true
+skipTcpProbe: true
+defaultPort: 10800
+traits:
+  schemaAware: false
+  treeSchema: true
+supportLevel: understand
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: true
+  objectSource: false
+  schemaSearch: true
+  diagram: false
+  tableDataEdit: false
+  tableStructureEdit: true
+  tableImport: false
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: true
+  fieldLineage: false
+  sqlExplain: false
+  userAdmin: true
+  driverManagement: true

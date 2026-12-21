@@ -1,0 +1,36 @@
+schemaVersion: 1
+order: 590
+dbType: spanner
+compareModes: [schema, data]
+rustVariant: Spanner
+label: Google Cloud Spanner
+runtimeMode: agent
+mcpMode: bridge
+agentKey: spanner
+driverStoreVisible: true
+driverStoreOrder: 29
+singleConnectionPool: false
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 444
+traits:
+  schemaAware: false
+  treeSchema: true
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: false
+  objectSource: false
+  schemaSearch: false
+  diagram: false
+  tableDataEdit: true
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: true
+  sqlExplain: false
+  userAdmin: false
+  driverManagement: true

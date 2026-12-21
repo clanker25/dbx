@@ -1,0 +1,40 @@
+schemaVersion: 1
+order: 330
+dbType: gaussdb
+compareModes: [schema, data]
+transferSupportLevel: family-compatible
+transferObjectFamily: postgres
+rustVariant: Gaussdb
+label: GaussDB
+dialect: GaussDB
+runtimeMode: native
+mcpMode: bridge
+singleConnectionPool: false
+metadataConnectionScoped: false
+skipTcpProbe: false
+defaultPort: 5431
+traits:
+  schemaAware: true
+  clearableQuerySchema: true
+  treeSchema: true
+  pgVacuum: true
+  pgLikeStructure: false
+  diagramSql: false
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: false
+  objectBrowser: false
+  objectSource: false
+  schemaSearch: true
+  diagram: true
+  tableDataEdit: true
+  tableStructureEdit: false
+  tableImport: true
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: true
+  fieldLineage: true
+  sqlExplain: false
+  userAdmin: true
+  driverManagement: false

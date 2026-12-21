@@ -1,0 +1,33 @@
+schemaVersion: 1
+order: 220
+dbType: doris
+compareModes: [schema, data]
+rustVariant: Doris
+label: Doris
+dialect: Doris
+runtimeMode: native
+mcpMode: direct
+singleConnectionPool: false
+metadataConnectionScoped: true
+skipTcpProbe: false
+defaultPort: 9040
+traits:
+  showSystemDatabases: true
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: false
+  objectBrowser: true
+  objectSource: false
+  schemaSearch: false
+  diagram: false
+  tableDataEdit: true
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: true
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: true
+  sqlExplain: true
+  userAdmin: true
+  driverManagement: false

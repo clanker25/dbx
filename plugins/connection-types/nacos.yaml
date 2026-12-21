@@ -1,0 +1,31 @@
+schemaVersion: 1
+order: 690
+dbType: nacos
+rustVariant: Nacos
+label: Nacos
+runtimeMode: native
+mcpMode: unsupported
+singleConnectionPool: true
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 8847
+formKind: nacos
+supportLevel: connect
+specializedSurface: false
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: false
+  objectSource: false
+  schemaSearch: false
+  diagram: false
+  tableDataEdit: false
+  tableStructureEdit: true
+  tableImport: false
+  dataTransfer: false
+  sqlFileExecution: false
+  databaseCreate: false
+  fieldLineage: false
+  sqlExplain: false
+  userAdmin: true
+  driverManagement: false

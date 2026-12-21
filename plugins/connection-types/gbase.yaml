@@ -1,0 +1,44 @@
+schemaVersion: 0
+order: 450
+dbType: gbase
+compareModes: [schema, data]
+transferObjectFamily: mysql
+rustVariant: Gbase
+label: 南大通用 GBase 8a
+dialect: GBase
+runtimeMode: agent
+mcpMode: bridge
+agentKey: gbase8a
+driverStoreVisible: true
+driverStoreOrder: 15
+driverProfiles:
+  - profile: gbase8a
+    agentKey: gbase8a
+    label: 南大通用 GBase 8a
+    storeVisible: false
+    storeOrder: 15
+singleConnectionPool: false
+metadataConnectionScoped: false
+skipTcpProbe: true
+defaultPort: 5258
+traits:
+  schemaAware: false
+  treeSchema: false
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: true
+  objectBrowser: true
+  objectSource: true
+  schemaSearch: true
+  diagram: false
+  tableDataEdit: true
+  tableStructureEdit: true
+  tableImport: false
+  dataTransfer: false
+  sqlFileExecution: true
+  databaseCreate: false
+  fieldLineage: false
+  sqlExplain: false
+  userAdmin: true
+  driverManagement: true

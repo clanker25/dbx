@@ -1,0 +1,42 @@
+schemaVersion: 1
+order: 250
+dbType: dameng
+compareModes: [schema, data]
+transferSupportLevel: family-compatible
+transferObjectFamily: oracle
+rustVariant: Dameng
+label: 达梦 DM8
+dialect: Dameng
+runtimeMode: agent
+mcpMode: bridge
+agentKey: dameng
+driverStoreVisible: true
+driverStoreOrder: 1
+singleConnectionPool: true
+metadataConnectionScoped: true
+skipTcpProbe: true
+defaultPort: 5236
+traits:
+  schemaAware: false
+  singleDatabase: true
+  clearableQuerySchema: false
+  fetchFirst: true
+  diagramSql: true
+supportLevel: operate
+capabilities:
+  queryExecution: true
+  metadataBrowse: false
+  objectBrowser: false
+  objectSource: true
+  schemaSearch: true
+  diagram: true
+  tableDataEdit: false
+  tableStructureEdit: true
+  tableImport: true
+  dataTransfer: true
+  sqlFileExecution: true
+  databaseCreate: true
+  fieldLineage: true
+  sqlExplain: true
+  userAdmin: false
+  driverManagement: true
